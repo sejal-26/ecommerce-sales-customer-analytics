@@ -100,5 +100,3 @@ Use the processed output CSVs as data sources. Follow `powerbi/dashboard_guide.m
 ## Repository hygiene
 Do not commit raw data, processed data, virtual environments, secrets, or local editor files. See `.gitignore`.
 
-## Suggested resume bullet (edit to reflect what you personally completed)
-Built an end-to-end e-commerce analytics project using Python, MySQL, and Power BI to analyze sales trends, product performance, repeat purchasing, RFM customer segments, geographic revenue, and delivery efficiency across the Olist dataset.
